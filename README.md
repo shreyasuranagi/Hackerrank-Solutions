@@ -16,7 +16,7 @@ Hackerrank Python Solutions
 Started: Nov 2026
 | # | Language | Easy | Medium | Hard |
 | :---: | :--- | :--- | :--- | :---: |
-| 1 | Python | 11 | 0 | 0 |
+| 1 | Python | 12 | 0 | 0 |
 
 
 
