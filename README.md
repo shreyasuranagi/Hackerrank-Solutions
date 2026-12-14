@@ -10,13 +10,13 @@ A dedicated repository containing my solutions to Python, SQL practice problems 
 - Code Explanation and Approach
 
 📊 Python Progress Tracker
-- **Challenges Completed: PYTHON** `11`
+- **Challenges Completed: PYTHON** `12`
 
 Hackerrank Python Solutions
 Started: Nov 2026
 | # | Language | Easy | Medium | Hard |
 | :---: | :--- | :--- | :--- | :---: |
-| 1 | Python | 12 | 0 | 0 |
+| 1 | Python | 12 | 1 | 0 |
 
 
 
